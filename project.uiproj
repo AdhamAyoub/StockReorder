@@ -1,0 +1,6 @@
+{
+  "Name": "StockReorder",
+  "ProjectType": "Process",
+  "Description": "Low-stock reorder robot: State Machine, LINQ filter, rule workflow and data-driven test.",
+  "MainFile": "Main.xaml"
+}
